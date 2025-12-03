@@ -1,0 +1,7 @@
+std_3,Yahya
+std_4,Ali
+std_1,Javeen kumar
+std_2,Yahya
+std_9,Wali
+std_11,Yahya
+std_14,Ali
